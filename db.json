@@ -1,0 +1,36 @@
+{
+  "usuarios": [
+    {
+      "id": "40e2",
+      "nome": "Toninho",
+      "email": "toninho@email.com"
+    },
+    {
+      "id": "260e",
+      "nome": "Toninho Andrade",
+      "email": "toninho@email.com"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "titulo": "Primeiro Post",
+      "conteudo": "Olá mundo!"
+    },
+    {
+      "id": "2",
+      "titulo": "Segundo Post",
+      "conteudo": "Esse é outro exemplo."
+    },
+    {
+      "titulo": "Agora sim ",
+      "conteudo": "Vamos conitnuar mesmo não sabendo de nada ",
+      "id": "9f34"
+    },
+    {
+      "id": "d184",
+      "titulo": "",
+      "conteudo": ""
+    }
+  ]
+}
